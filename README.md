@@ -1,5 +1,7 @@
 # Xcatcher — X (Twitter) MCP Server and Agent Skill
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lvpiggyqq-xcatcher-mcp-manifest-13fb4ba7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lvpiggyqq-xcatcher-mcp-manifest-13fb4ba7)
+
 [Xcatcher](https://xcatcher.top/en/) gives AI agents recent public X (formerly Twitter) posts for one or many named account handles. It combines a public Remote MCP server, an installable Agent Skill, structured JSON results, a REST API, and accountless x402 v2 USDC pay-per-crawl on Base.
 
 ## Start here
